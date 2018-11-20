@@ -1,5 +1,5 @@
 
-* /logs	Logster::Web
+* GET   /logs	Logster::Web
 
 * POST	/api/v1/authenticate(.:format)	
 * GET	/api/v1/checkauth(.:format)

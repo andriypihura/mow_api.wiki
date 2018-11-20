@@ -3,7 +3,7 @@
 
 * POST	/api/v1/authenticate(.:format)	
 * GET	/api/v1/checkauth(.:format)
-* 	
+
 * GET	/api/v1/users/:user_id/menus/:menu_id/menu_items(.:format)
 * POST	/api/v1/users/:user_id/menus/:menu_id/menu_items(.:format)	
 * GET	/api/v1/users/:user_id/menus/:menu_id/menu_items/:id(.:format)	

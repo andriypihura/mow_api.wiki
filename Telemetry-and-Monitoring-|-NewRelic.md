@@ -8,8 +8,8 @@ New Relic APM's user interface provides both current and historical information 
 ### Menu on web insights screenshot
 ![insights](https://res.cloudinary.com/darkee/image/upload/v1544178343/insights_miuweo.png)
 
-### Small video (PRO account)
-[Loom video](https://www.useloom.com/share/e8530fd91cae4e91920fd7b0ab1ae2f1)
+### Small video for Menu on web (PRO account functionality)
+[Loom video](https://www.useloom.com/share/c96419ab4e0045fa989aefa3546f0ea7)
 
 ### Check all available features here
 https://newrelic.com/application-monitoring/features
